@@ -1,0 +1,4 @@
+LIBRARY WatchUnlockCP
+EXPORTS
+    DllGetClassObject PRIVATE
+    DllCanUnloadNow PRIVATE

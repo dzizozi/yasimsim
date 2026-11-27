@@ -1,0 +1,7 @@
+build/
+release/
+windows/build/
+node_modules/
+*.log
+secret/
+mac/dist/
